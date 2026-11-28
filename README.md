@@ -5,7 +5,7 @@
 ## 先说结论
 
 在 OKSub 充值 ChatGPT Plus 只要 6 步，通常几分钟完成，全程不需要账号密码：  
-① 打开 oksub.net，在 ChatGPT Plus（¥135 / 30 天）上点「立即充值」；  
+① 打开 oksub.net，在 ChatGPT Plus（¥139 / 30 天）上点「立即充值」；  
 ② 填一个常用邮箱，选微信支付或 USDT；  
 ③ 点「立即支付」→「前往安全支付」，30 分钟内扫码付款，到账后自动跳到订单页；  
 ④ 在已登录 ChatGPT 的浏览器里打开 chatgpt.com/api/auth/session，Ctrl/⌘ + A 全选、Ctrl/⌘ + C 复制整页；  
@@ -48,7 +48,7 @@
 
 | 套餐 | 价格（30 天） | 对应官方 | 充值方式 |
 | --- | --- | --- | --- |
-| **ChatGPT Plus** | **¥135** | $20 / 月 | 付款后自助充值，几分钟到账 |
+| **ChatGPT Plus** | **¥139** | $20 / 月 | 付款后自助充值，几分钟到账 |
 | ChatGPT Pro 100 | ¥699 | $100 / 月 | 付款后自助充值，支持覆盖已有订阅 |
 | ChatGPT Pro 200 | ¥1200 | $200 / 月 | 付款后联系客服，人工开通 |
 
@@ -60,7 +60,7 @@
 
 ### 第 1 步：打开 OKSub，选择 ChatGPT Plus
 
-打开 **[oksub.net](https://oksub.net/)**，往下找到「ChatGPT 套餐」，在 **ChatGPT Plus**（¥135 / 月 · 30 天）卡片上点「**立即充值**」。
+打开 **[oksub.net](https://oksub.net/)**，往下找到「ChatGPT 套餐」，在 **ChatGPT Plus**（¥139 / 月 · 30 天）卡片上点「**立即充值**」。
 
 ![OKSub 首页的 ChatGPT 套餐：ChatGPT Plus ¥135、Pro 100 ¥699、Pro 200 ¥1200，在 Plus 卡片上点立即充值](images/chatgpt-recharge-01-home.webp)
 
