@@ -226,4 +226,13 @@ ChatGPT Plus 没有预检：粘贴 session 内容后直接点「提交充值」�
 
 ---
 
+## 📚 更多教程
+
+- 🎬 视频版（带语音讲解）+ 英文 / 俄文版：[ChatGPT Plus 充值保姆级教程](https://github.com/sunreview/ChatGPT-Plus-Recharge-Guide)
+- 📝 还没有 ChatGPT 账号：[ChatGPT 注册教程](https://github.com/sunreview/chatgpt-register-guide)
+- 🎨 开通 Plus 后玩生图：[ChatGPT 生图教程](https://github.com/sunreview/chatgpt-image-guide)
+- 🧠 Plus 能不能用 GPT-6 Astra：[GPT-6 Astra 使用指南](https://github.com/sunreview/gpt-6-astra-guide)
+
+---
+
 本文首发于 [OKSub](https://oksub.net)，原文地址：https://oksub.net/blog/chatgpt-plus-recharge-guide
